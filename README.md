@@ -2,8 +2,8 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/LeetCode-Solutions-orange?style=for-the-badge&logo=leetcode&logoColor=white" />
-  <img src="https://img.shields.io/badge/Total%20Solved-152-brightgreen?style=for-the-badge&logo=github" />
-  <img src="https://img.shields.io/badge/10--Day%20Avg-0.20%2Fday-blue?style=for-the-badge&logo=leetcode" />
+  <img src="https://img.shields.io/badge/Total%20Solved-153-brightgreen?style=for-the-badge&logo=github" />
+  <img src="https://img.shields.io/badge/10--Day%20Avg-0.30%2Fday-blue?style=for-the-badge&logo=leetcode" />
   <img src="https://img.shields.io/badge/Sync-LeetSync-ff69b4?style=for-the-badge" />
 </p>
 
@@ -17,10 +17,10 @@
 
 | Difficulty | Count | Ratio | Visual Progress |
 | :--- | :---: | :---: | :--- |
-| 🟢 **Easy** | **67** | 44.1% | `█████████░░░░░░░░░░░` |
-| 🟡 **Medium** | **76** | 50.0% | `██████████░░░░░░░░░░` |
-| 🔴 **Hard** | **8** | 5.3% | `█░░░░░░░░░░░░░░░░░░░` |
-| 🏆 **Total** | **152** | 100% | `████████████████████` |
+| 🟢 **Easy** | **67** | 43.8% | `█████████░░░░░░░░░░░` |
+| 🟡 **Medium** | **77** | 50.3% | `██████████░░░░░░░░░░` |
+| 🔴 **Hard** | **8** | 5.2% | `█░░░░░░░░░░░░░░░░░░░` |
+| 🏆 **Total** | **153** | 100% | `████████████████████` |
 
 </div>
 
@@ -32,11 +32,11 @@
 
 | Metric | Value | Details & Breakdown |
 | :--- | :---: | :--- |
-| 📊 **10-Day Daily Average** | **0.20 questions / day** | `2 questions solved in last 10 days` |
+| 📊 **10-Day Daily Average** | **0.30 questions / day** | `3 questions solved in last 10 days` |
 | 🔥 **Active Days (Last 10)** | **1 / 10 days** (10%) | `██░░░░░░░░░░░░░░░░░░` |
-| 🎯 **Avg Difficulty Score** | **1.30 / 3.00** | 🟢 Easy Focus |
-| 🟢 **Easy (Recent)** | **7** (70.0%) | `██████████████░░░░░░` |
-| 🟡 **Medium (Recent)** | **3** (30.0%) | `██████░░░░░░░░░░░░░░` |
+| 🎯 **Avg Difficulty Score** | **1.40 / 3.00** | 🟢 Easy Focus |
+| 🟢 **Easy (Recent)** | **6** (60.0%) | `████████████░░░░░░░░` |
+| 🟡 **Medium (Recent)** | **4** (40.0%) | `████████░░░░░░░░░░░░` |
 | 🔴 **Hard (Recent)** | **0** (0.0%) | `░░░░░░░░░░░░░░░░░░░░` |
 
 </div>
@@ -128,6 +128,7 @@
 | 0282 | [Expression Add Operators](https://leetcode.com/problems/expression-add-operators/) | 🔴 Hard | C++ | Arrays & Hashing | [`0282-expression-add-operators`](./0282-expression-add-operators/) |
 | 0283 | [Move Zeroes](https://leetcode.com/problems/move-zeroes/) | 🟢 Easy | C++ | Two Pointers | [`0283-move-zeroes`](./0283-move-zeroes/) |
 | 0303 | [Range Sum Query - Immutable](https://leetcode.com/problems/range-sum-query-immutable/) | 🟢 Easy | C++ | Prefix Sum | [`0303-range-sum-query-immutable`](./0303-range-sum-query-immutable/) |
+| 0319 | [Bulb Switcher](https://leetcode.com/problems/bulb-switcher/) | 🟡 Medium | C++ | Arrays & Hashing | [`0319-bulb-switcher`](./0319-bulb-switcher/) |
 | 0328 | [Odd Even Linked List](https://leetcode.com/problems/odd-even-linked-list/) | 🟡 Medium | C++ | Arrays & Hashing | [`0328-odd-even-linked-list`](./0328-odd-even-linked-list/) |
 | 0402 | [Remove K Digits](https://leetcode.com/problems/remove-k-digits/) | 🟡 Medium | C++ | Arrays & Hashing | [`0402-remove-k-digits`](./0402-remove-k-digits/) |
 | 0435 | [Non-overlapping Intervals](https://leetcode.com/problems/non-overlapping-intervals/) | 🟡 Medium | C++ | Arrays & Hashing | [`0435-non-overlapping-intervals`](./0435-non-overlapping-intervals/) |
