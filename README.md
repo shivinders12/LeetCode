@@ -2,8 +2,8 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/LeetCode-Solutions-orange?style=for-the-badge&logo=leetcode&logoColor=white" />
-  <img src="https://img.shields.io/badge/Total%20Solved-151-brightgreen?style=for-the-badge&logo=github" />
-  <img src="https://img.shields.io/badge/10--Day%20Avg-0.80%2Fday-blue?style=for-the-badge&logo=leetcode" />
+  <img src="https://img.shields.io/badge/Total%20Solved-152-brightgreen?style=for-the-badge&logo=github" />
+  <img src="https://img.shields.io/badge/10--Day%20Avg-0.20%2Fday-blue?style=for-the-badge&logo=leetcode" />
   <img src="https://img.shields.io/badge/Sync-LeetSync-ff69b4?style=for-the-badge" />
 </p>
 
@@ -17,10 +17,10 @@
 
 | Difficulty | Count | Ratio | Visual Progress |
 | :--- | :---: | :---: | :--- |
-| 🟢 **Easy** | **66** | 43.7% | `█████████░░░░░░░░░░░` |
-| 🟡 **Medium** | **76** | 50.3% | `██████████░░░░░░░░░░` |
+| 🟢 **Easy** | **67** | 44.1% | `█████████░░░░░░░░░░░` |
+| 🟡 **Medium** | **76** | 50.0% | `██████████░░░░░░░░░░` |
 | 🔴 **Hard** | **8** | 5.3% | `█░░░░░░░░░░░░░░░░░░░` |
-| 🏆 **Total** | **151** | 100% | `████████████████████` |
+| 🏆 **Total** | **152** | 100% | `████████████████████` |
 
 </div>
 
@@ -32,11 +32,11 @@
 
 | Metric | Value | Details & Breakdown |
 | :--- | :---: | :--- |
-| 📊 **10-Day Daily Average** | **0.80 questions / day** | `8 questions solved in last 10 days` |
-| 🔥 **Active Days (Last 10)** | **7 / 10 days** (70%) | `██████████████░░░░░░` |
-| 🎯 **Avg Difficulty Score** | **1.40 / 3.00** | 🟢 Easy Focus |
-| 🟢 **Easy (Recent)** | **6** (60.0%) | `████████████░░░░░░░░` |
-| 🟡 **Medium (Recent)** | **4** (40.0%) | `████████░░░░░░░░░░░░` |
+| 📊 **10-Day Daily Average** | **0.20 questions / day** | `2 questions solved in last 10 days` |
+| 🔥 **Active Days (Last 10)** | **1 / 10 days** (10%) | `██░░░░░░░░░░░░░░░░░░` |
+| 🎯 **Avg Difficulty Score** | **1.30 / 3.00** | 🟢 Easy Focus |
+| 🟢 **Easy (Recent)** | **7** (70.0%) | `██████████████░░░░░░` |
+| 🟡 **Medium (Recent)** | **3** (30.0%) | `██████░░░░░░░░░░░░░░` |
 | 🔴 **Hard (Recent)** | **0** (0.0%) | `░░░░░░░░░░░░░░░░░░░░` |
 
 </div>
@@ -141,6 +141,7 @@
 | 0509 | [Fibonacci Number](https://leetcode.com/problems/fibonacci-number/) | 🟢 Easy | C++ | Arrays & Hashing | [`0509-fibonacci-number`](./0509-fibonacci-number/) |
 | 0543 | [Diameter of Binary Tree](https://leetcode.com/problems/diameter-of-binary-tree/) | 🟢 Easy | C++ | Arrays & Hashing | [`0543-diameter-of-binary-tree`](./0543-diameter-of-binary-tree/) |
 | 0678 | [Valid Parenthesis String](https://leetcode.com/problems/valid-parenthesis-string/) | 🟡 Medium | C++ | Arrays & Hashing | [`0678-valid-parenthesis-string`](./0678-valid-parenthesis-string/) |
+| 0700 | [Search in a Binary Search Tree](https://leetcode.com/problems/search-in-a-binary-search-tree/) | 🟢 Easy | C++ | Binary Search | [`0700-search-in-a-binary-search-tree`](./0700-search-in-a-binary-search-tree/) |
 | 0704 | [Binary Search](https://leetcode.com/problems/binary-search/) | 🟢 Easy | C++ | Binary Search | [`0704-binary-search`](./0704-binary-search/) |
 | 0735 | [Asteroid Collision](https://leetcode.com/problems/asteroid-collision/) | 🟡 Medium | C++ | Arrays & Hashing | [`0735-asteroid-collision`](./0735-asteroid-collision/) |
 | 0796 | [Rotate String](https://leetcode.com/problems/rotate-string/) | 🟢 Easy | C++ | Arrays & Hashing | [`0796-rotate-string`](./0796-rotate-string/) |
