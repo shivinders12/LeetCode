@@ -2,8 +2,8 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/LeetCode-Solutions-orange?style=for-the-badge&logo=leetcode&logoColor=white" />
-  <img src="https://img.shields.io/badge/Total%20Solved-154-brightgreen?style=for-the-badge&logo=github" />
-  <img src="https://img.shields.io/badge/10--Day%20Avg-0.40%2Fday-blue?style=for-the-badge&logo=leetcode" />
+  <img src="https://img.shields.io/badge/Total%20Solved-155-brightgreen?style=for-the-badge&logo=github" />
+  <img src="https://img.shields.io/badge/10--Day%20Avg-0.50%2Fday-blue?style=for-the-badge&logo=leetcode" />
   <img src="https://img.shields.io/badge/Sync-LeetSync-ff69b4?style=for-the-badge" />
 </p>
 
@@ -17,10 +17,10 @@
 
 | Difficulty | Count | Ratio | Visual Progress |
 | :--- | :---: | :---: | :--- |
-| 🟢 **Easy** | **68** | 44.2% | `█████████░░░░░░░░░░░` |
-| 🟡 **Medium** | **77** | 50.0% | `██████████░░░░░░░░░░` |
+| 🟢 **Easy** | **69** | 44.5% | `█████████░░░░░░░░░░░` |
+| 🟡 **Medium** | **77** | 49.7% | `██████████░░░░░░░░░░` |
 | 🔴 **Hard** | **8** | 5.2% | `█░░░░░░░░░░░░░░░░░░░` |
-| 🏆 **Total** | **154** | 100% | `████████████████████` |
+| 🏆 **Total** | **155** | 100% | `████████████████████` |
 
 </div>
 
@@ -32,7 +32,7 @@
 
 | Metric | Value | Details & Breakdown |
 | :--- | :---: | :--- |
-| 📊 **10-Day Daily Average** | **0.40 questions / day** | `4 questions solved in last 10 days` |
+| 📊 **10-Day Daily Average** | **0.50 questions / day** | `5 questions solved in last 10 days` |
 | 🔥 **Active Days (Last 10)** | **1 / 10 days** (10%) | `██░░░░░░░░░░░░░░░░░░` |
 | 🎯 **Avg Difficulty Score** | **1.30 / 3.00** | 🟢 Easy Focus |
 | 🟢 **Easy (Recent)** | **7** (70.0%) | `██████████████░░░░░░` |
@@ -141,6 +141,7 @@
 | 0503 | [Next Greater Element II](https://leetcode.com/problems/next-greater-element-ii/) | 🟡 Medium | C++ | Arrays & Hashing | [`0503-next-greater-element-ii`](./0503-next-greater-element-ii/) |
 | 0509 | [Fibonacci Number](https://leetcode.com/problems/fibonacci-number/) | 🟢 Easy | C++ | Arrays & Hashing | [`0509-fibonacci-number`](./0509-fibonacci-number/) |
 | 0543 | [Diameter of Binary Tree](https://leetcode.com/problems/diameter-of-binary-tree/) | 🟢 Easy | C++ | Arrays & Hashing | [`0543-diameter-of-binary-tree`](./0543-diameter-of-binary-tree/) |
+| 0584 | [Find Customer Referee](https://leetcode.com/problems/find-customer-referee/) | 🟢 Easy | MySQL | Arrays & Hashing | [`0584-find-customer-referee`](./0584-find-customer-referee/) |
 | 0678 | [Valid Parenthesis String](https://leetcode.com/problems/valid-parenthesis-string/) | 🟡 Medium | C++ | Arrays & Hashing | [`0678-valid-parenthesis-string`](./0678-valid-parenthesis-string/) |
 | 0700 | [Search in a Binary Search Tree](https://leetcode.com/problems/search-in-a-binary-search-tree/) | 🟢 Easy | C++ | Binary Search | [`0700-search-in-a-binary-search-tree`](./0700-search-in-a-binary-search-tree/) |
 | 0704 | [Binary Search](https://leetcode.com/problems/binary-search/) | 🟢 Easy | C++ | Binary Search | [`0704-binary-search`](./0704-binary-search/) |
