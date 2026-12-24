@@ -92,6 +92,7 @@ Problem Number,Title,Difficulty,Language,URL,Timestamp
 503,"Next Greater Element II",Medium,C++,https://leetcode.com/problems/next-greater-element-ii/,2026-09-12 18:41:23
 509,"Fibonacci Number",Easy,C++,https://leetcode.com/problems/fibonacci-number/,2026-09-06 11:28:21
 543,"Diameter of Binary Tree",Easy,C++,https://leetcode.com/problems/diameter-of-binary-tree/,2026-10-26 09:32:00
+584,"Find Customer Referee",Easy,MySQL,https://leetcode.com/problems/find-customer-referee/,2026-12-24 17:50:04
 678,"Valid Parenthesis String",Medium,C++,https://leetcode.com/problems/valid-parenthesis-string/,2026-10-11 17:06:28
 700,"Search in a Binary Search Tree",Easy,C++,https://leetcode.com/problems/search-in-a-binary-search-tree/,2026-12-24 17:36:37
 704,"Binary Search",Easy,C++,https://leetcode.com/problems/binary-search/,2026-08-16 12:28:57
